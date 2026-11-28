@@ -1,0 +1,8 @@
+# Thème de l'app StreamPub (même charte que la maquette et le schéma d'architecture)
+[theme]
+base = "dark"
+primaryColor = "#6FD3FF"
+backgroundColor = "#06122A"
+secondaryBackgroundColor = "#0A1B36"
+textColor = "#F4FAFF"
+font = "sans serif"

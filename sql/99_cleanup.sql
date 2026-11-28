@@ -1,0 +1,9 @@
+-- ============================================================================
+-- DYNAMIC TABLES PIPELINE · 99 · NETTOYAGE COMPLET (DESTRUCTIF)
+-- À lancer seulement sur décision : décommenter les lignes.
+-- StreamPub est une entreprise fictive ; toutes les données sont simulées.
+-- ============================================================================
+-- USE ROLE ACCOUNTADMIN;
+-- DROP DATABASE  IF EXISTS STREAMPUB;
+-- DROP WAREHOUSE IF EXISTS WH_PIPELINE;
+-- DROP ROLE      IF EXISTS DH_M05_PIPELINE;
