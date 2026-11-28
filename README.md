@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="#-le-problème-du-client">Problème</a> ·
+  <a href="#-le-cas-dentreprise">Le cas</a> ·
   <a href="#-larchitecture">Architecture</a> ·
   <a href="#-démarrage-rapide">Démarrage</a> ·
   <a href="#-les-6-preuves">Preuves</a> ·
@@ -27,7 +27,7 @@
 
 ---
 
-## 🎯 Le problème du client
+## 🎯 Le cas d'entreprise
 
 **StreamPub** *(régie publicitaire fictive)* affiche les publicités de 5 annonceurs sur des milliers de sites. Lundi, 9 h : le directeur commercial ouvre le tableau de bord des campagnes… et les chiffres s'arrêtent à 3 h du matin. Une étape du pipeline de nuit a pris du retard, et toutes les suivantes ont attendu.
 
@@ -217,7 +217,7 @@ Exécution du **28 novembre 2026** · compte d'essai Enterprise · AWS · wareho
 ---
 
 <p align="center">
-  <sub>Un projet <b>DataHouz</b> · par <a href="https://www.linkedin.com/in/valdes-feudjio/">Valdes Feudjio</a>, Senior Data Engineer, j'accompagne les entreprises dans leurs projets Data &amp; IA · <a href="https://www.youtube.com/@datahouz">youtube.com/@datahouz</a><br>
+  <sub>Un projet <b>DataHouz</b> · par <a href="https://www.linkedin.com/in/valdes-feudjio/">Valdes Feudjio</a>, Senior Data Engineer, à titre personnel · <a href="https://www.youtube.com/@datahouz">youtube.com/@datahouz</a><br>
   StreamPub est une entreprise fictive ; toutes les données sont simulées.<br>
-  DataHouz est une marque indépendante. Snowflake et Streamlit sont des marques de leurs propriétaires respectifs.</sub>
+  DataHouz est un projet personnel de partage de connaissances, indépendant de tout employeur. Snowflake et Streamlit sont des marques de leurs propriétaires respectifs.</sub>
 </p>
